@@ -71,7 +71,6 @@ J'aime apprendre en construisant des projets concrets, de la collecte des donné
 **Bases de données**
 - PostgreSQL
 - MySQL
-- MongoDB
 
 </td>
 <td valign="top" width="33%">
